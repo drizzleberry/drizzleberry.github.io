@@ -17,4 +17,5 @@ But they don't really have a choice, do they?
 
 <br>
 
-Inventory 847 is hosted here at https://inventory847.pages.dev/, and is actively updated; new episodes (1 to 3) are posted on the 10th of each month.
+Inventory 847 is hosted here at <https://inventory847.pages.dev/>. The series is currently in progress, and is updated with new episodes monthly.
+
