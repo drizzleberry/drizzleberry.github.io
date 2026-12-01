@@ -19,3 +19,4 @@ But they don't really have a choice, do they?
 
 Inventory 847 is hosted here at <https://inventory847.pages.dev/>. The series is currently in progress, and is updated with new episodes monthly.
 
+Tumblr: @drizzleberry1
