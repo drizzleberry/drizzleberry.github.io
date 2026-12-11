@@ -1,6 +1,6 @@
 ---
 layout: episode
-title: The Client
+title: The Visitor
 permalink: /7/
 date: 2026 Dec 10
 ---
