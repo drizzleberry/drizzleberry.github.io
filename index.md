@@ -28,6 +28,14 @@ Nora doesn't mind working overtime until 1 am. Really, it's no problem.
 
 The Internet is the most advanced research tool ever created.
 
-**Episode 7:** <a>Coming December 10</a>
+**Episode 7:** [The Visitor](/7/)
+
+A misunderstanding occurs when a seedy character appears at Northline's door.
+
+**Episode 8:** [Cable Crew, Part 1](/8/)
+
+Darrell is not a paranormal investigator; he's a warehouse foreman.
+
+**Episode 9:** <a>Cable Crew, Part 2 | Coming January 10</a>
 
 
