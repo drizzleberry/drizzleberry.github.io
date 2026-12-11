@@ -244,3 +244,7 @@ The bell dinged. The man had already taken his leave.
 "We'll, uh, set you up."
 
 _Well, a dollar's a dollar._ Marty dusted his hands and strode back towards his office. It'd been a productive day regardless, and this masked weirdo had signed to a pleasingly hefty monthly payment, whether or not he actually came back with his property in a timely manner. The company would be out of the hole in no time, Marty assured himself. Whistling some obscure '60s show tune as he walked down the floor, he jangled his keys around before inserting the silver one in his office door. He stretched as he entered, ready to get back to Rollercoaster Tycoon — and took a sudden step back. Sitting on his hardwood desk, displacing the scattered sheets and his coffee mug, was a cardboard box. On its side was printed three digits: "846."
+
+<div class="episode-nav">
+« <a href="/6/">Previous</a> | Episode 7 | <a href="/8/">Next</a> »
+</div>
