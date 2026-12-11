@@ -6,7 +6,7 @@ date: 2026 Oct 10
 ---
 
 <div class="episode-nav">
-« <a href="/4/">Previous</a> | Episode 5 | <a>Next</a> »
+« <a href="/4/">Previous</a> | Episode 5 | <a href="/6/">Next</a> »
 </div>
 
 > 🌐︎ how to tell if pc hacked
