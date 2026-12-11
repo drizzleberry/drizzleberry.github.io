@@ -5,6 +5,10 @@ permalink: /8/
 date: 2026 Dec 10
 ---
 
+<div class="episode-nav">
+« <a href="/7/">Previous</a> | Episode 8 | <a>Next</a> »
+</div>
+
 After two and a half decades or so in the storage business, Darrell had picked up the odd but always useful motor skill of walking while looking down at a clipboard — without stupidly colliding into any of the steel bays or concrete walls that comprised Northline Depot. He squinted at the page, struggling to read the handwriting.
 
 <div class="blockquote">
@@ -268,3 +272,7 @@ Box cutter and foreman's permission in hand, Jamie dashed over — pacing hersel
 One quick, clean cut.
 
 The box didn't spew out anything gross or toxic, and her organs were still inside her and quite intact, so that crisis was averted. Removing the flaps, it was entirely filled with… styrofoam packing peanuts? She kept digging through mounds of the stuff, one part worried that the whole thing was a dud and the box was _only_ packing peanuts. After a few seconds, however, her fingers hit gold. Or rather, steel. She pulled from the box a small metal cage, a cube around around ten or eleven inches wide that comfortably fit in her hands. She gazed — elated, perplexed, disturbed — at what was trapped within that wire-mesh prison: Object #846.
+
+<div class="episode-nav">
+« <a href="/7/">Previous</a> | Episode 8 | <a>Next</a> »
+</div>
