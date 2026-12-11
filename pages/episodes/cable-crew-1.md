@@ -34,12 +34,10 @@ Another page.
     
 *   Change toilet paper
     
-
 *   Follow up w/ HWCA (by Wed)
     
 *   Housekeeping stuff
     
-
 *   Re-count aisles 3, 12, 15, 19
     
 *   Reorganize space efficiency? (if time)
@@ -103,7 +101,7 @@ Darrell checked his watch. He didn't have time for this bullshit. It was a box w
 
 <br>
 
-\*
+<p style="text-align: center;"> * </p>
 
 <br>
 
@@ -153,7 +151,7 @@ It wasn't even 11:30 yet. Jamie backed away from the cart as if it was a sleepin
 
 <br>
 
-\*
+<p style="text-align: center;"> * </p>
 
 <br>
 
@@ -247,7 +245,7 @@ Darrell scowled at him.
 
 <br>
 
-\*
+<p style="text-align: center;"> * </p>
 
 <br>
 
