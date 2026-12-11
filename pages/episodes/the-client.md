@@ -5,6 +5,10 @@ permalink: /7/
 date: 2026 Dec 10
 ---
 
+<div class="episode-nav">
+« <a href="/6/">Previous</a> | Episode 7 | <a href="/8/">Next</a> »
+</div>
+
 A white box truck bumbled down the uneven road, "NORTHLINE STORAGE SERVICES" painted black on the side in stunningly bad calligraphy. Tess rested both hands on the steering wheel. Jamie leaned her head on the seatbelt, staring out the window at the barren Midwestern plains.
 
 "The thing is," Jamie rambled on to Tess, "I've searched everywhere for any kind of clues or hints — old threads and forums, news articles, investigator blogs — but none of it matches. It's all stupid shit like UFO sightings and government documents on Bigfoot."
