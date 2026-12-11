@@ -13,35 +13,39 @@ After two and a half decades or so in the storage business, Darrell had picked u
 
 <div class="blockquote">
 
-*   Verify and sign shipments ✓
+<ul>
+<li><p>Verify and sign shipments ✓</p>
+</li>
+<li><p>Re-packing move</p>
+</li>
+<li><p>Outgoing sealed tanks fluid &lt;= do today</p>
+</li>
+<li><p>Other outgoing/pickup ✓ mostly done</p>
+</li>
+<li><p>Processing zone backlog (in progress)</p>
+</li>
+</ul>
     
-*   Re-packing move
-    
-*   Outgoing sealed tanks fluid <= do today
-    
-*   Other outgoing/pickup ✓ mostly done
-    
-*   Processing zone backlog (in progress)
-    
-
 </div>
 
 Another page.
 
 <div class="blockquote">
 
-*   Check expired plans + remove
-    
-*   Change toilet paper
-    
-*   Follow up w/ HWCA (by Wed)
-    
-*   Housekeeping stuff
-    
-*   Re-count aisles 3, 12, 15, 19
-    
-*   Reorganize space efficiency? (if time)
-    
+<ul>
+<li><p>Check expired plans + remove</p>
+</li>
+<li><p>Change toilet paper</p>
+</li>
+<li><p>Follow up w/ HWCA (by Wed)</p>
+</li>
+<li><p>Housekeeping stuff</p>
+</li>
+<li><p>Re-count aisles 3, 12, 15, 19</p>
+</li>
+<li><p>Reorganize space efficiency? (if time)</p>
+</li>
+</ul>
 
 </div>
 
