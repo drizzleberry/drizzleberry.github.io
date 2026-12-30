@@ -2,6 +2,7 @@
 layout: episode
 title: Form 14B Transcript
 permalink: /3/transcript/
+description: Accessibility mode for Episode 3.
 date: 2026 Oct 10
 ---
 
