@@ -2,6 +2,7 @@
 layout: episode
 title: Scientific Inquiry
 permalink: /4/
+description: Jamie takes study of #847 into her own hands, while Marty faces the reality of Northline’s finances.
 date: 2026 Oct 10
 ---
 
