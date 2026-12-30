@@ -2,6 +2,7 @@
 layout: episode
 title: The Visitor
 permalink: /7/
+description: A misunderstanding occurs when a seedy character appears at Northline’s door.
 date: 2026 Dec 10
 ---
 
