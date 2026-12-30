@@ -2,6 +2,7 @@
 layout: episode
 title: Pandora's Box, Part 1
 permalink: /1/
+description: Northline Depot’s database is deleted, and Jamie discovers something she really shouldn’t have.
 date: 2026 Sep 10
 ---
 

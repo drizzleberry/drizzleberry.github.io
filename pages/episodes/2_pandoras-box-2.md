@@ -2,6 +2,7 @@
 layout: episode
 title: Pandora's Box, Part 2
 permalink: /2/
+description: The crew gets together to discuss what to do with Jamie’s bizarre discovery.
 date: 2026 Sep 10
 ---
 

@@ -2,6 +2,7 @@
 layout: episode
 title: Cable Crew, Part 1
 permalink: /8/
+description: Darrell is not a paranormal investigator; he’s a warehouse foreman.
 date: 2026 Dec 10
 ---
 
