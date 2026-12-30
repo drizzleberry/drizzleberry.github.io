@@ -1,9 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <link rel="canonical" href="{{ page.url | replace:'index.html','' | prepend: site.url }}" />
+  <meta name="description" content="{{ page.description | default: site.description | strip_html | normalize_whitespace | truncate: 160 | escape }}" />
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Inventory 847 | {{ page.title }}</title>
+  <link rel="canonical" href="{{ page.url | replace:'index.html','' | prepend: site.url }}" />
+  <meta name="description" content="{{ page.description | default: site.description | strip_html | normalize_whitespace | truncate: 160 | escape }}" />
   <link rel="stylesheet" href="/assets/css/style.css">
 </head>
 <body>
